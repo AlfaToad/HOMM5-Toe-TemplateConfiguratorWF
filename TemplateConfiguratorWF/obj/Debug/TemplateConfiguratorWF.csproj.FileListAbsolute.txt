@@ -1,0 +1,5 @@
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\TemplateConfiguratorWF\obj\Debug\TemplateConfiguratorWF.csproj.AssemblyReference.cache
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\TemplateConfiguratorWF\obj\Debug\TemplateConfigGenerator.Form1.resources
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\TemplateConfiguratorWF\obj\Debug\TemplateConfiguratorWF.Properties.Resources.resources
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\TemplateConfiguratorWF\obj\Debug\TemplateConfiguratorWF.csproj.GenerateResource.cache
+C:\Users\Serega\Desktop\руководства стим\HoMMV_ToE\TemplateConfiguratorWF\obj\Debug\TemplateConfiguratorWF.csproj.CoreCompileInputs.cache
